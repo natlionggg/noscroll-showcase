@@ -25,6 +25,7 @@ Built in a 5-person team for INF2007 (Mobile Application Development) at the Sin
 | Backend | Firebase Authentication, Cloud Firestore |
 | Platform | Android Accessibility Service API (app blocking) |
 | CI | GitHub Actions (unit and instrumented tests) |
+
 ## Screenshots
 
 | Focus session | Pet evolution | Leaderboard | Friends |
