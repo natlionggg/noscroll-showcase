@@ -6,7 +6,7 @@ Built in a 5-person team for INF2007 (Mobile Application Development) at the Sin
 
 > The source code lives in a private team repository. This repo is a showcase of the project and my contributions. Code samples are available on request.
 
-https://www.youtube.com/watch?v=3u0yodyBZUU
+**[▶ Watch the demo](https://www.youtube.com/watch?v=3u0yodyBZUU)**.
 
 ## Features
 
@@ -25,17 +25,11 @@ https://www.youtube.com/watch?v=3u0yodyBZUU
 | Backend | Firebase Authentication, Cloud Firestore |
 | Platform | Android Accessibility Service API (app blocking) |
 | CI | GitHub Actions (unit and instrumented tests) |
-
 ## Screenshots
 
-<!-- Replace with your own screenshots -->
 | Focus session | Pet evolution | Leaderboard | Friends |
 |---|---|---|---|
-| <img width="202" height="443" alt="Figure10" src="https://github.com/user-attachments/assets/dbdc7a7f-443b-4db7-9391-b0fce0597c9f" />
- | <img width="406" height="900" alt="image" src="https://github.com/user-attachments/assets/1d9d9e26-d381-4ce5-9af0-245a732d25ea" />
- | <img width="402" height="904" alt="image" src="https://github.com/user-attachments/assets/f36db446-58e0-499c-80cf-892189c96559" />
- | <img width="397" height="811" alt="image" src="https://github.com/user-attachments/assets/d737f6d8-6437-4b52-b324-fc426aa27f0c" />
- |
+| <img width="200" alt="Focus session" src="https://github.com/user-attachments/assets/dbdc7a7f-443b-4db7-9391-b0fce0597c9f" /> | <img width="200" alt="Pet evolution" src="https://github.com/user-attachments/assets/1d9d9e26-d381-4ce5-9af0-245a732d25ea" /> | <img width="200" alt="Leaderboard" src="https://github.com/user-attachments/assets/f36db446-58e0-499c-80cf-892189c96559" /> | <img width="200" alt="Friends" src="https://github.com/user-attachments/assets/d737f6d8-6437-4b52-b324-fc426aa27f0c" /> |
 
 ## My contributions
 
