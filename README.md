@@ -6,7 +6,7 @@ Built in a 5-person team for INF2007 (Mobile Application Development) at the Sin
 
 > The source code lives in a private team repository. This repo is a showcase of the project and my contributions. Code samples are available on request.
 
-[![NoScroll demo video](https://img.youtube.com/vi/3u0yodyBZUU/hqdefault.jpg)](https://www.youtube.com/watch?v=3u0yodyBZUU)
+**[▶ Watch the demo](https://www.youtube.com/watch?v=3u0yodyBZUU)**
 
 ## Features
 
